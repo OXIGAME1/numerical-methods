@@ -92,9 +92,9 @@ f(x) = x³ − 2x − 5, f′(x) = 3x² − 2, ε = 10⁻¹⁰.
 | Секущие | 2.094551481542 | 7 |
 | Ньютон | 2.094551481542 | 5 |
 
-![Рисунок 1]
-(<img width="1477" height="737" alt="image" src="https://github.com/user-attachments/assets/f6c48b07-cf70-455c-8c92-e27907f5a8bd" />
-)
+
+<img width="1477" height="737" alt="image" src="https://github.com/user-attachments/assets/f6c48b07-cf70-455c-8c92-e27907f5a8bd" />
+
 
 *Рисунок 1 — вывод программы для задачи 1: журналы Ньютона и секущих, сравнение методов*
 
@@ -155,7 +155,6 @@ f(x) = x³ − 2x + 2, f′(x) = 3x² − 2.
 | Секущие | −2, −1 | -1.769292354239 | 8 |
 | Бисекция | [−2, −1] | -1.769292354264 | 35 |
 
-![Рисунок 2]
 <img width="2555" height="1331" alt="image" src="https://github.com/user-attachments/assets/24ff7cc7-2465-488c-aa11-7f02f51f83ab" />
 
 
@@ -203,8 +202,7 @@ f(x) = cos x − kx, f′(x) = −sin x − k, ε = 10⁻¹⁰.
 | 1e-08 | 6 | 0.00e+00 | 0.0e+00 |
 | 1e-12 | 6 | 0.00e+00 | 0.0e+00 |
 
-![Рисунок 3]<img width="2559" height="1151" alt="image" src="https://github.com/user-attachments/assets/5a8a4dd8-0b85-4326-bb3d-26033143b7fd" />
-)
+<img width="2559" height="1151" alt="image" src="https://github.com/user-attachments/assets/5a8a4dd8-0b85-4326-bb3d-26033143b7fd" /> 
 
 *Рисунок 3 — вывод программы для задачи 3: три метода при k = 0.5, разные k и разные ε*
 
